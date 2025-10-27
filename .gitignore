@@ -1,0 +1,15 @@
+.env
+node_modules/
+dist/
+build/
+.vscode/
+.DS_Store
+npm-debug.log
+yarn-error.log
+.idea/
+coverage/
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo       
